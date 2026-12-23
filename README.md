@@ -6,7 +6,7 @@
 
 One sentence: the text message its maker wishes they had sent and never
 did — a 2:14 a.m. message to Mara about the spare key still on the ring
-after eleven months. `main.ts` writes the line (174 characters) to
+after eleven months. `main.ts` writes the line (172 characters) to
 `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, falling back
 to `/output`).
 
